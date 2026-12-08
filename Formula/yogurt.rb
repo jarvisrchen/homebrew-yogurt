@@ -1,16 +1,16 @@
 class Yogurt < Formula
   desc "Local-first meeting copilot -- Granola's UX, your machine."
   homepage "https://github.com/jarvisrchen/yogurt-releases"
-  version "4.2.1"
+  version "4.3.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jarvisrchen/yogurt-releases/releases/download/v4.2.1/yogurt-aarch64-apple-darwin.tar.gz"
-      sha256 "93ef8ac18614b1a5e52c89885632f72c9790ed5c628bc26b77d9e8b84d901d93"
+      url "https://github.com/jarvisrchen/yogurt-releases/releases/download/v4.3.0/yogurt-aarch64-apple-darwin.tar.gz"
+      sha256 "64f18bd4fbb6ea2d833f90132812f735745520782635106dfd53992b0d9b88e8"
     else
-      url "https://github.com/jarvisrchen/yogurt-releases/releases/download/v4.2.1/yogurt-x86_64-apple-darwin.tar.gz"
-      sha256 "8afc60211d4bf42e4604bea7156c6663e86e75c0c39ce3db6ef30d4354faaebf"
+      url "https://github.com/jarvisrchen/yogurt-releases/releases/download/v4.3.0/yogurt-x86_64-apple-darwin.tar.gz"
+      sha256 "ab5b0b0a21d317934d60d981bd00667053591b2126f1452c947d98804d6e3625"
     end
   end
 
